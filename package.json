@@ -1,0 +1,27 @@
+{
+  "name": "openclaw-onebot-multi-agent-router",
+  "version": "0.1.0",
+  "description": "Split a single OneBot/NapCat QQ account into multiple OpenClaw logical accounts and agents.",
+  "main": "src/middleware/group-router.js",
+  "scripts": {
+    "start": "node src/middleware/group-router.js",
+    "check": "node --check src/middleware/group-router.js && tsc --noEmit"
+  },
+  "keywords": [
+    "openclaw",
+    "onebot",
+    "napcat",
+    "qq",
+    "multi-agent",
+    "router"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.11.0"
+  }
+}
+

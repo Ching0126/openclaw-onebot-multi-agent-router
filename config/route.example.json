@@ -1,0 +1,27 @@
+{
+  "napcat": {
+    "url": "ws://127.0.0.1:3001",
+    "accessTokenEnv": "NAPCAT_TOKEN"
+  },
+  "routes": {
+    "GROUP_ID_01": {
+      "port": 3002,
+      "accountId": "t01",
+      "agentId": "tutor01",
+      "name": "Tutor01"
+    },
+    "GROUP_ID_02": {
+      "port": 3003,
+      "accountId": "t02",
+      "agentId": "tutor02",
+      "name": "Tutor02"
+    },
+    "GROUP_ID_03": {
+      "port": 3004,
+      "accountId": "t03",
+      "agentId": "tutor03",
+      "name": "Tutor03"
+    }
+  }
+}
+

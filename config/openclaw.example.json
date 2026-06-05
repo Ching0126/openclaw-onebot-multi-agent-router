@@ -1,0 +1,70 @@
+{
+  "agents": {
+    "list": [
+      {
+        "id": "manager",
+        "name": "manager",
+        "workspace": "/path/to/workspace-manager"
+      },
+      {
+        "id": "tutor01",
+        "name": "tutor01",
+        "workspace": "/path/to/workspace-tutor01"
+      },
+      {
+        "id": "tutor02",
+        "name": "tutor02",
+        "workspace": "/path/to/workspace-tutor02"
+      }
+    ]
+  },
+  "bindings": [
+    {
+      "agentId": "manager",
+      "match": {
+        "channel": "qqbot",
+        "accountId": "*"
+      }
+    },
+    {
+      "agentId": "tutor01",
+      "match": {
+        "channel": "onebot",
+        "accountId": "t01"
+      }
+    },
+    {
+      "agentId": "tutor02",
+      "match": {
+        "channel": "onebot",
+        "accountId": "t02"
+      }
+    }
+  ],
+  "tools": {
+    "sessions": {
+      "visibility": "all"
+    },
+    "agentToAgent": {
+      "enabled": true
+    }
+  },
+  "channels": {
+    "onebot": {
+      "enabled": true,
+      "accounts": {
+        "t01": {
+          "wsUrl": "ws://127.0.0.1:3002",
+          "httpUrl": "http://127.0.0.1:3002",
+          "accessToken": "replace-me"
+        },
+        "t02": {
+          "wsUrl": "ws://127.0.0.1:3003",
+          "httpUrl": "http://127.0.0.1:3003",
+          "accessToken": "replace-me"
+        }
+      }
+    }
+  }
+}
+
